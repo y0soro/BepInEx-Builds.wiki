@@ -1,6 +1,6 @@
 ### Some plugin breaks after updating the game
 
-If you have `UpdateInteropAssemblies = false` in your `BepInEx.cfg`, the game version-specific interop dlls required by plugins will not regenerate.
+If you have `UpdateInteropAssemblies = false` in your `BepInEx/config/BepInEx.cfg`, the game version-specific interop dlls required by plugins will not regenerate.
 
 In that case, you should rename `BepInEx/{GameName}/interop` or ``BepInEx/interop`` folder to like `interop_backup` so BepInEx regenerates missing interop dlls.
 
